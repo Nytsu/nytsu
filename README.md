@@ -12,4 +12,4 @@ I enjoy working across the stack, from embedded systems and firmware to applicat
 
 I also compete in fencing, which is what led me to build JustIn.
 
-**[Portfolio](https://nytsu.github.io/nytsu/)** · **[LinkedIn](https://linkedin.com/in/justinjdelacruz)** · **[JustIn](https://justinfencing.com)**
+**[Portfolio](https://nytsu.github.io/)** · **[LinkedIn](https://linkedin.com/in/justinjdelacruz)** · **[JustIn](https://justinfencing.com)**
