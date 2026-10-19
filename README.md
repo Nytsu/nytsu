@@ -1,6 +1,6 @@
 # Hey, I'm Justin 👋
 
-### Software Developer · Founder · Product Builder
+### Software Developer · Founder
 
 I build software and hardware products from idea to working prototype.
 
